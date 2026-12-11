@@ -8,6 +8,7 @@ My LeetCode DSA Solutions
 | ------- | ------- |
 | [0001-two-sum](https://github.com/kanganmane/DSA/tree/main/0001-two-sum/) | Easy |
 | [0268-missing-number](https://github.com/kanganmane/DSA/tree/main/0268-missing-number/) | Easy |
+| [0283-move-zeroes](https://github.com/kanganmane/DSA/tree/main/0283-move-zeroes/) | Easy |
 | [0704-binary-search](https://github.com/kanganmane/DSA/tree/main/0704-binary-search/) | Easy |
 ## Hash Table
 | Problem Name | Difficulty |
@@ -43,4 +44,8 @@ My LeetCode DSA Solutions
 | [1378-replace-employee-id-with-the-unique-identifier](https://github.com/kanganmane/DSA/tree/main/1378-replace-employee-id-with-the-unique-identifier/) | Easy |
 | [1581-customer-who-visited-but-did-not-make-any-transactions](https://github.com/kanganmane/DSA/tree/main/1581-customer-who-visited-but-did-not-make-any-transactions/) | Easy |
 | [1757-recyclable-and-low-fat-products](https://github.com/kanganmane/DSA/tree/main/1757-recyclable-and-low-fat-products/) | Easy |
+## Two Pointers
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0283-move-zeroes](https://github.com/kanganmane/DSA/tree/main/0283-move-zeroes/) | Easy |
 <!---LeetCode Topics End-->
