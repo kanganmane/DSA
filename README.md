@@ -58,4 +58,9 @@ My LeetCode DSA Solutions
 | [0125-valid-palindrome](https://github.com/kanganmane/DSA/tree/main/0125-valid-palindrome/) | Easy |
 | [0242-valid-anagram](https://github.com/kanganmane/DSA/tree/main/0242-valid-anagram/) | Easy |
 | [0344-reverse-string](https://github.com/kanganmane/DSA/tree/main/0344-reverse-string/) | Easy |
+| [1047-remove-all-adjacent-duplicates-in-string](https://github.com/kanganmane/DSA/tree/main/1047-remove-all-adjacent-duplicates-in-string/) | Easy |
+## Stack
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1047-remove-all-adjacent-duplicates-in-string](https://github.com/kanganmane/DSA/tree/main/1047-remove-all-adjacent-duplicates-in-string/) | Easy |
 <!---LeetCode Topics End-->
