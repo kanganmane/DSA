@@ -14,6 +14,7 @@ My LeetCode DSA Solutions
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0001-two-sum](https://github.com/kanganmane/DSA/tree/main/0001-two-sum/) | Easy |
+| [0242-valid-anagram](https://github.com/kanganmane/DSA/tree/main/0242-valid-anagram/) | Easy |
 | [0268-missing-number](https://github.com/kanganmane/DSA/tree/main/0268-missing-number/) | Easy |
 ## Binary Search
 | Problem Name | Difficulty |
@@ -31,6 +32,7 @@ My LeetCode DSA Solutions
 ## Sorting
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0242-valid-anagram](https://github.com/kanganmane/DSA/tree/main/0242-valid-anagram/) | Easy |
 | [0268-missing-number](https://github.com/kanganmane/DSA/tree/main/0268-missing-number/) | Easy |
 ## Database
 | Problem Name | Difficulty |
@@ -52,5 +54,6 @@ My LeetCode DSA Solutions
 ## String
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0242-valid-anagram](https://github.com/kanganmane/DSA/tree/main/0242-valid-anagram/) | Easy |
 | [0344-reverse-string](https://github.com/kanganmane/DSA/tree/main/0344-reverse-string/) | Easy |
 <!---LeetCode Topics End-->
