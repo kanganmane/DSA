@@ -7,6 +7,7 @@ My LeetCode DSA Solutions
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0001-two-sum](https://github.com/kanganmane/DSA/tree/main/0001-two-sum/) | Easy |
+| [0135-candy](https://github.com/kanganmane/DSA/tree/main/0135-candy/) | Hard |
 | [0268-missing-number](https://github.com/kanganmane/DSA/tree/main/0268-missing-number/) | Easy |
 | [0283-move-zeroes](https://github.com/kanganmane/DSA/tree/main/0283-move-zeroes/) | Easy |
 | [0704-binary-search](https://github.com/kanganmane/DSA/tree/main/0704-binary-search/) | Easy |
@@ -63,4 +64,8 @@ My LeetCode DSA Solutions
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/kanganmane/DSA/tree/main/1047-remove-all-adjacent-duplicates-in-string/) | Easy |
+## Greedy
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0135-candy](https://github.com/kanganmane/DSA/tree/main/0135-candy/) | Hard |
 <!---LeetCode Topics End-->
